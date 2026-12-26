@@ -1,3 +1,5 @@
+"""Write the Permit Packet for Beto entry to /output/entry.txt."""
+
 import os
 
 TEXT = """To Beto, who runs a taco truck. From Permit Packet, $25 once, no subscription.
@@ -7,10 +9,13 @@ I answered: Your expiry date counted back day by day, the first three deadlines,
 Beto, 79 out of 100, sold: Good, the first page is what I needed. Send the photo tonight and I'll look at the dates before I pay.
 """
 
-def main():
+
+def main() -> None:
+    # The entry text above is the finished sponsor exchange, unchanged.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(TEXT)
+
 
 if __name__ == "__main__":
     main()
